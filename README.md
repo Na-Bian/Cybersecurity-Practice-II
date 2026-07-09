@@ -4,20 +4,23 @@
 
 ## 主要工具
 
-* 实验环境与靶场：DVWA、Ubuntu 22.04、Docker 自定义桥接网络、学院 VPN，用于 Web 漏洞复现、ARP/DH 容器网络搭建与靶机访问。
-* Web 渗透与请求分析：Burp Suite、sqlmap、浏览器开发者工具、弱口令字典，用于暴力破解、命令注入、CSRF、文件包含/上传和 SQL/SQL 盲注实验。
-* 抓包与网络调试：Wireshark、netcat、Linux 网络命令（ip、arp、route 等），用于观察 ARP/ICMP/TCP/UDP 报文、验证中间人转发与流量篡改结果。
-* Python 3：主要脚本语言，用于 Scapy 报文构造、DH 客户端/服务端/中间人脚本、BMP 信息隐藏和密码学算法实现。
-* Scapy：用于数据包嗅探、ICMP spoofing、ARP Request/Reply/Gratuitous ARP 构造、ARP poisoning MITM 和 DH 协商报文篡改。
-* Python 密码学与数学库：gmpy2、SymPy、NumPy、PyCryptodome、Jupyter Notebook/SageMath 等，用于大整数分解、素数计数、RSA、离散对数、LLL/背包和古典密码分析。
-* 信息隐藏与 GUI：BMP 文件处理、PyQt6，用于实现最低有效位信息隐藏、信息提取和图形化操作界面。
-* 文档与 AI 辅助：Microsoft Word、OpenAI Codex / AI 工具，用于实验记录、报告草稿整合、问题分析和文字润色。
+* DVWA 实验环境
+* Ubuntu 22.04 虚拟机
+* Docker
+* Burp Suite
+* sqlmap
+* Wireshark
+* netcat
+* Python 3.14
+* Scapy
+* Microsoft Word
+* OpenAI Codex
 
 © 2026 那，边。版权所有。仅供参考。
 
 ## 实践内容
 
-本仓库整理《网络空间安全综合实践 II》课程材料、实验代码、截图素材和实验报告。实践内容覆盖 Web 安全、ARP 缓存中毒、Diffie-Hellman 中间人攻击、信息隐藏和密码学分析等模块。
+《网络空间安全综合实践 II》课程材料、实验代码、截图素材和实验报告。实践内容覆盖 Web 安全、ARP 缓存中毒、Diffie-Hellman 中间人攻击、信息隐藏和密码学分析等模块。
 
 主要内容包括：
 
@@ -26,7 +29,6 @@
 * Diffie-Hellman 密钥交换中间人攻击实验
 * BMP 图像信息隐藏实验
 * 古典密码分析、离散对数、大整数分解、背包加密与 LLL 实验
-* 实验报告草稿、截图与最终报告
 
 ## 目录说明
 
@@ -84,4 +86,3 @@
 
 * 仓库内容仅供课程学习、复现实验过程和报告写作参考，请勿直接抄袭提交。
 * 部分代码涉及网络攻击与安全实验，只能在授权实验环境中运行。
-* 仓库已排除 `.idea`、`__pycache__`、`.DS_Store` 等本地环境文件。
