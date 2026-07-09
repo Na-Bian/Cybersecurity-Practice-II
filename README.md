@@ -4,15 +4,14 @@
 
 ## 主要工具
 
-* Python
-* Scapy
-* DVWA 实验环境
-* Burp Suite
-* SQLmap
-* Wireshark
-* Python 数学库
-* Microsoft Word
-* OpenAI Codex
+* 实验环境与靶场：DVWA、Ubuntu 22.04、Docker 自定义桥接网络、学院 VPN，用于 Web 漏洞复现、ARP/DH 容器网络搭建与靶机访问。
+* Web 渗透与请求分析：Burp Suite、sqlmap、浏览器开发者工具、弱口令字典，用于暴力破解、命令注入、CSRF、文件包含/上传和 SQL/SQL 盲注实验。
+* 抓包与网络调试：Wireshark、netcat、Linux 网络命令（ip、arp、route 等），用于观察 ARP/ICMP/TCP/UDP 报文、验证中间人转发与流量篡改结果。
+* Python 3：主要脚本语言，用于 Scapy 报文构造、DH 客户端/服务端/中间人脚本、BMP 信息隐藏和密码学算法实现。
+* Scapy：用于数据包嗅探、ICMP spoofing、ARP Request/Reply/Gratuitous ARP 构造、ARP poisoning MITM 和 DH 协商报文篡改。
+* Python 密码学与数学库：gmpy2、SymPy、NumPy、PyCryptodome、Jupyter Notebook/SageMath 等，用于大整数分解、素数计数、RSA、离散对数、LLL/背包和古典密码分析。
+* 信息隐藏与 GUI：BMP 文件处理、PyQt6，用于实现最低有效位信息隐藏、信息提取和图形化操作界面。
+* 文档与 AI 辅助：Microsoft Word、OpenAI Codex / AI 工具，用于实验记录、报告草稿整合、问题分析和文字润色。
 
 © 2026 那，边。版权所有。仅供参考。
 
