@@ -4,13 +4,15 @@
 
 ## 主要工具
 
-* Python 3
+* Python
 * Scapy
-* DVWA / Web 安全实验环境
+* DVWA 实验环境
+* Burp Suite
+* SQLmap
 * Wireshark
-* SageMath / Python 数学库
+* Python 数学库
 * Microsoft Word
-* OpenAI / AI 辅助报告整理
+* OpenAI Codex
 
 © 2026 那，边。版权所有。仅供参考。
 
